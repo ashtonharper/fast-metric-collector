@@ -1,0 +1,11 @@
+# ashtonharper local ignores (4fe9c8)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+*.log
